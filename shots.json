@@ -1,0 +1,6 @@
+[
+  { "file": "01-overview-desktop.jpg", "path": "#/overview", "viewport": { "width": 1440, "height": 1000 } },
+  { "file": "02-bills-desktop.jpg", "path": "#/bills", "viewport": { "width": 1440, "height": 1000 } },
+  { "file": "03-goals-desktop.jpg", "path": "#/goals", "viewport": { "width": 1440, "height": 1000 } },
+  { "file": "04-overview-phone.jpg", "path": "#/overview", "viewport": { "width": 390, "height": 844 } }
+]
